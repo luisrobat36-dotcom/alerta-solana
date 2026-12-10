@@ -1,5 +1,7 @@
 # Alerta Solana
 
+**Native Android app (Expo), no web deploy.** Companion web apps from the same Long Tail submission: [Swap Guard](https://longtail-swap-guard.vercel.app) · [Pool Radar](https://longtail-pool-radar.vercel.app) · [DD Agent](https://longtail-dd-agent.vercel.app) · [Carteira em Meticais](https://carteira-em-meticais.vercel.app)
+
 **Smart alerts for long-tail Solana tokens, on your Seeker.**
 Follow any Solana token (search by name or paste a mint), set a % price move, liquidity-drop, volume-spike or new-pool alert, and get a local notification that tells you *why* it fired. Tap it to open a detail screen with a chart, the pools, and an on-chain safety check (mint / freeze authority). Connect your wallet (read-only, via Mobile Wallet Adapter) to auto-follow what you already hold.
 
